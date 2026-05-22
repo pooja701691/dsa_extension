@@ -1,0 +1,42 @@
+{
+  "name": "stackflex",
+  "displayName": "DSA Visualizer",
+  "publisher": "your-name",
+  "description": "Visualizes DSA insert operations in a webview.",
+  "version": "0.0.1",
+
+  "engines": {
+    "vscode": "^1.120.0"
+  },
+
+  "categories": [
+    "Other"
+  ],
+
+  "activationEvents": [
+    "onCommand:stackflex.start"
+  ],
+
+  "main": "./extension.js",
+
+  "contributes": {
+    "commands": [
+      {
+        "command": "stackflex.start",
+        "title": "Start DSA Visualizer"
+      }
+    ]
+  },
+
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+
+  "devDependencies": {
+    "eslint": "^9.39.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
